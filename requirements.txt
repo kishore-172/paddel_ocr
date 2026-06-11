@@ -1,0 +1,10 @@
+streamlit
+paddleocr==3.0.3
+paddlex==3.0.3
+paddlepaddle==3.0.0
+
+pymupdf
+pillow
+numpy
+opencv-python
+pandas
